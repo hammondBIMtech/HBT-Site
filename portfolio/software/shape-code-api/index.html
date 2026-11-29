@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shape Codes</title>
+
+    <link rel="stylesheet" href="/assets/css/global.css">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/css/shape-codes.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div id="header"></div>
+
+
+    <!-- Shape Codes -->
+    <section class="shape-codes" id="shape-codes-page">
+
+        <div class="inner shape-codes-content">
+
+            <h2 id="shape-codes-title">
+                Shape Codes
+            </h2>
+
+            <hr class="line-break-p">
+
+            <h5 id="shape-codes-subtitle" style="color: var(--color-text-light);">
+                Reinforcement Bar Shape Calculations
+            </h5>
+
+            <p id="shape-codes-intro">
+                Select a reinforcement bar shape code to view its geometry,
+                required dimensions and calculated results.
+            </p>
+
+            <br>
+            <br>
+
+
+            <!-- JavaScript injects shape cards -->
+            <div
+                class="shape-codes-grid"
+                id="shape-codes-grid"
+                aria-live="polite"
+            ></div>
+
+
+            <!-- JavaScript creates pagination -->
+            <nav
+                id="shape-codes-pagination"
+                class="shape-codes-pagination"
+                aria-label="Shape code pagination"
+            ></nav>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+
+    <script src="/assets/js/components.js"></script>
+    <script src="/assets/js/script.js"></script>
+    <script src="/assets/js/shape-codes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "unit": "mm",
+  "shapes": [
+    {
+      "shape_code": "00",
+      "image": "/assets/media/shape-codes-api/s0.webp",
+      "dimensions": {
+        "A": 0
+      }
+    },
+    {
+      "shape_code": "01",
+      "image": "/assets/media/shape-codes-api/s1.webp",
+      "dimensions": {
+        "A": 0
+      }
+    },
+    {
+      "shape_code": "11",
+      "image": "/assets/media/shape-codes-api/s11.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "shape_code": "12",
+      "image": "/assets/media/shape-codes-api/s12.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "shape_code": "13",
+      "image": "/assets/media/shape-codes-api/s13.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "shape_code": "14",
+      "image": "/assets/media/shape-codes-api/s14.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "shape_code": "15",
+      "image": "/assets/media/shape-codes-api/s15.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "shape_code": "21",
+      "image": "/assets/media/shape-codes-api/s21.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "shape_code": "22",
+      "image": "/assets/media/shape-codes-api/s22.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "shape_code": "23",
+      "image": "/assets/media/shape-codes-api/s23.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "shape_code": "24",
+      "image": "/assets/media/shape-codes-api/s24.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "shape_code": "25",
+      "image": "/assets/media/shape-codes-api/s25.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "shape_code": "26",
+      "image": "/assets/media/shape-codes-api/s26.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "shape_code": "27",
+      "image": "/assets/media/shape-codes-api/s27.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "shape_code": "28",
+      "image": "/assets/media/shape-codes-api/s28.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "shape_code": "29",
+      "image": "/assets/media/shape-codes-api/s29.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "shape_code": "31",
+      "image": "/assets/media/shape-codes-api/s31.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "shape_code": "32",
+      "image": "/assets/media/shape-codes-api/s32.webp",
+      "dimensions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    }
+  ]
+}
