@@ -4513,3 +4513,8 @@ body > section .inner > h2 {
     }
 
 }
+
+/* Prevent page scrolling when using the IFC viewer */
+bim-grid {
+    overscroll-behavior: contain;
+}
