@@ -2836,9 +2836,6 @@ body > section .inner > h2 {
 
     margin-left: calc(50% - 50vw);
     margin-right: calc(50% - 50vw);
-
-    padding-left: 5%;
-    padding-right: 5%;
 }
 
 
@@ -4518,3 +4515,4 @@ body > section .inner > h2 {
 bim-grid {
     overscroll-behavior: contain;
 }
+
