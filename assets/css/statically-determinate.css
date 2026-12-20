@@ -1,0 +1,784 @@
+
+/* ============================================================
+   HAMMOND BIM TECH
+   STATICALLY DETERMINATE INDEX
+   ============================================================ */
+
+
+/* PAGE SECTION
+------------------------------------------------------------ */
+
+.sd-index {
+    width: 100%;
+    min-height: 80vh;
+
+    padding-top: calc(var(--h-height) + var(--space-2xl));
+    padding-bottom: var(--space-3xl);
+
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+
+/* HEADER
+------------------------------------------------------------ */
+
+.sd-index-header {
+    margin-bottom: var(--space-2xl);
+}
+
+.sd-index-header h2 {
+    margin-top: var(--space-l);
+    margin-bottom: var(--space-m);
+
+    color: var(--color-text-light);
+}
+
+.sd-index-header > p {
+    max-width: 850px;
+    margin-bottom: 0;
+
+    color: var(--color-secondary);
+}
+
+
+/* BACK LINK
+------------------------------------------------------------ */
+
+.sd-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+
+    color: var(--color-secondary);
+
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.sd-back-link:hover {
+    color: var(--color-tertiary);
+}
+
+
+/* QUESTION GRID
+------------------------------------------------------------ */
+
+.sd-question-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: var(--space-l);
+
+    width: 100%;
+    align-items: stretch;
+}
+
+
+/* QUESTION CARD
+------------------------------------------------------------ */
+
+.sd-question-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    height: 100%;
+
+    padding: var(--space-s);
+
+    background-color: #262323;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    color: var(--color-text-light);
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.sd-question-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--color-tertiary);
+
+    background-color: #302c2c;
+}
+
+
+/* CARD IMAGE
+------------------------------------------------------------ */
+
+.sd-question-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    background-color: #f5f5f5;
+
+    margin-bottom: var(--space-m);
+}
+
+.sd-question-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform 0.35s ease;
+}
+
+.sd-question-card:hover .sd-question-image img {
+    transform: scale(1.025);
+}
+
+
+/* CARD CONTENT
+------------------------------------------------------------ */
+
+.sd-question-code {
+    display: block;
+
+    margin-bottom: var(--space-xs);
+
+    color: var(--color-tertiary);
+
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 700;
+
+    letter-spacing: 0.04em;
+
+    overflow-wrap: anywhere;
+}
+
+.sd-question-title {
+    margin: 0;
+
+    color: var(--color-text-light);
+
+    font-family: var(--font-primary);
+    font-size: var(--text-h6);
+    line-height: var(--lh-heading);
+}
+
+
+/* CARD LINK
+------------------------------------------------------------ */
+
+.sd-question-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: var(--space-s);
+
+    margin-top: auto;
+    padding-top: var(--space-m);
+
+    color: var(--color-text-light);
+
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 600;
+}
+
+.sd-question-link span:last-child {
+    color: var(--color-tertiary);
+    font-size: 1.2rem;
+}
+
+.sd-question-card:focus-visible {
+    outline: 2px solid var(--color-tertiary);
+    outline-offset: 4px;
+}
+
+
+/* LOADING / EMPTY / ERROR
+------------------------------------------------------------ */
+
+.sd-loading,
+.sd-empty,
+.sd-error {
+    grid-column: 1 / -1;
+
+    color: var(--color-secondary);
+    font-family: var(--font-secondary);
+}
+
+.sd-error {
+    color: #e58b82;
+}
+
+
+/* RESPONSIVE LAYOUT
+------------------------------------------------------------ */
+
+@media (min-width: 729px) {
+
+    .sd-question-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (min-width: 1024px) {
+
+    .sd-question-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* REDUCED MOTION
+------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sd-question-card,
+    .sd-question-image img {
+        transition: none;
+    }
+
+    .sd-question-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ============================================================
+   HAMMOND BIM TECH
+   STATICALLY DETERMINATE STRUCTURES
+   INDEX + QUESTION TEMPLATE
+   ============================================================ */
+
+
+/* ============================================================
+   PAGE FOUNDATION
+   ============================================================ */
+
+.sd-page {
+    width: 100%;
+    min-height: 80vh;
+    padding-top: calc(var(--h-height) + var(--space-2xl));
+    padding-bottom: var(--space-3xl);
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+
+/* ============================================================
+   PAGE HEADER
+   ============================================================ */
+
+.sd-page-header {
+    margin-bottom: var(--space-2xl);
+}
+
+.sd-back-link {
+    display: inline-block;
+    margin-bottom: var(--space-l);
+    color: var(--color-secondary);
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.sd-back-link:hover {
+    color: var(--color-tertiary);
+}
+
+.sd-eyebrow {
+    display: block;
+    margin-bottom: var(--space-s);
+    color: var(--color-tertiary);
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.sd-page-header h1 {
+    max-width: 1000px;
+    margin-bottom: var(--space-m);
+    color: var(--color-text-light);
+    font-size: var(--text-h2);
+    line-height: var(--lh-display);
+}
+
+.sd-page-header > p {
+    max-width: 850px;
+    margin-bottom: var(--space-m);
+    color: var(--color-secondary);
+}
+
+.sd-count {
+    margin-top: var(--space-m);
+    color: var(--color-secondary);
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+}
+
+
+/* ============================================================
+   QUESTION INDEX
+   ============================================================ */
+
+.sd-question-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-l);
+    width: 100%;
+    align-items: stretch;
+}
+
+.sd-question-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    padding: var(--space-s);
+    background-color: #262323;
+    border: 1px solid #454040;
+    color: var(--color-text-light);
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.sd-question-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-tertiary);
+    background-color: #302c2c;
+}
+
+.sd-question-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: var(--space-m);
+    overflow: hidden;
+    background-color: #f1f1f1;
+}
+
+.sd-question-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.sd-question-card:hover .sd-question-image img {
+    transform: scale(1.025);
+}
+
+.sd-question-code {
+    display: block;
+    margin-bottom: var(--space-xs);
+    color: var(--color-tertiary);
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.sd-question-title {
+    margin-bottom: 0;
+    color: var(--color-text-light);
+    font-size: var(--text-h6);
+}
+
+.sd-question-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-s);
+    margin-top: auto;
+    padding-top: var(--space-m);
+    color: var(--color-text-light);
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 600;
+}
+
+.sd-question-link span:last-child {
+    color: var(--color-tertiary);
+    font-size: 1.3rem;
+}
+
+.sd-question-card:focus-visible,
+.sd-back-link:focus-visible {
+    outline: 2px solid var(--color-tertiary);
+    outline-offset: 4px;
+}
+
+
+/* ============================================================
+   QUESTION TEMPLATE
+   ============================================================ */
+
+.sd-question-page .sd-page-header {
+    margin-bottom: var(--space-2xl);
+}
+
+.sd-content-section {
+    margin-bottom: var(--space-3xl);
+}
+
+.sd-section-heading {
+    display: flex;
+    align-items: center;
+    gap: var(--space-s);
+    margin-bottom: var(--space-l);
+    padding-bottom: var(--space-s);
+    border-bottom: 1px solid #484343;
+}
+
+.sd-section-heading h2 {
+    margin-bottom: 0;
+    color: var(--color-text-light);
+    font-size: var(--text-h4);
+}
+
+.sd-section-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background-color: var(--color-tertiary);
+    color: white;
+    font-family: var(--font-primary);
+    font-size: var(--text-xs);
+    font-weight: 700;
+}
+
+
+/* ============================================================
+   ORIGINAL QUESTION IMAGE
+   ============================================================ */
+
+.sd-original-question {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: var(--space-m);
+    background-color: #f4f4f4;
+    border: 1px solid #454040;
+}
+
+.sd-original-question img {
+    width: 100%;
+    max-height: 850px;
+    object-fit: contain;
+}
+
+
+/* ============================================================
+   HANDWRITTEN NOTES SLIDER
+   ============================================================ */
+
+.sd-slider {
+    width: 100%;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+
+.sd-slider-image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 300px;
+    padding: var(--space-m);
+    background-color: #f4f4f4;
+    border: 1px solid #454040;
+}
+
+.sd-slider-image-container img {
+    display: block;
+    width: 100%;
+    max-height: 1000px;
+    object-fit: contain;
+}
+
+.sd-slider-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-l);
+    margin-top: var(--space-m);
+}
+
+.sd-slider-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: 1px solid var(--color-tertiary);
+    background-color: transparent;
+    color: var(--color-text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.sd-slider-button:hover:not(:disabled) {
+    background-color: var(--color-tertiary);
+}
+
+.sd-slider-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.sd-slider-counter {
+    min-width: 65px;
+    color: var(--color-secondary);
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* ============================================================
+   NOTEBOOK PANEL
+   ============================================================ */
+
+.sd-notebook-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+    padding: var(--space-l);
+    border: 1px solid #454040;
+    background-color: #262323;
+}
+
+.sd-notebook-info h3 {
+    margin-bottom: var(--space-xs);
+    color: var(--color-text-light);
+    font-size: var(--text-h5);
+}
+
+.sd-notebook-info p {
+    margin-bottom: 0;
+    color: var(--color-secondary);
+}
+
+.sd-notebook-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    padding: var(--space-s) var(--space-m);
+    border: 2px solid var(--color-tertiary);
+    background-color: var(--color-tertiary);
+    color: white;
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.sd-notebook-link:hover {
+    background-color: transparent;
+    color: white;
+}
+
+.sd-notebook-link:focus-visible,
+.sd-slider-button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+
+.sd-bottom-navigation {
+    padding-top: var(--space-l);
+    border-top: 1px solid #454040;
+}
+
+.sd-bottom-navigation .sd-back-link {
+    margin-bottom: 0;
+}
+
+
+/* ============================================================
+   STATUS MESSAGES
+   ============================================================ */
+
+.sd-status,
+.sd-empty,
+.sd-error {
+    grid-column: 1 / -1;
+    color: var(--color-secondary);
+    font-family: var(--font-secondary);
+    font-size: var(--text-p);
+}
+
+.sd-error {
+    color: #e58b82;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (min-width: 729px) {
+
+    .sd-question-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .sd-question-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .sd-notebook-panel {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .sd-page {
+        padding-top: calc(var(--h-height) + var(--space-xl));
+        padding-bottom: var(--space-2xl);
+    }
+
+    .sd-content-section {
+        margin-bottom: var(--space-2xl);
+    }
+
+    .sd-original-question,
+    .sd-slider-image-container {
+        padding: var(--space-xs);
+    }
+
+    .sd-slider-image-container {
+        min-height: 200px;
+    }
+
+    .sd-notebook-panel {
+        padding: var(--space-m);
+    }
+
+}
+
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sd-question-card,
+    .sd-question-image img,
+    .sd-slider-button,
+    .sd-notebook-link {
+        transition: none;
+    }
+
+    .sd-question-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ============================================================
+   JUPYTER NOTEBOOK VIEWER
+   ============================================================ */
+
+.sd-notebook-viewer {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid #454040;
+    background: #ffffff;
+}
+
+.sd-notebook-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-m);
+    min-height: 48px;
+    padding: 0 var(--space-m);
+    background: #262323;
+    color: var(--color-text-light);
+    font-family: var(--font-secondary);
+    font-size: var(--text-xs);
+}
+
+.sd-notebook-toolbar-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sd-notebook-status {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #78b88a;
+}
+
+.sd-notebook-toolbar a {
+    color: var(--color-text-light);
+    text-decoration: none;
+}
+
+.sd-notebook-toolbar a:hover {
+    color: var(--color-tertiary);
+}
+
+.sd-notebook-frame {
+    display: block;
+    width: 100%;
+    height: 1200px;
+    border: 0;
+    background: #ffffff;
+}
+
+.sd-notebook-frame[hidden] {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    .sd-notebook-toolbar {
+        padding: var(--space-s);
+    }
+
+    .sd-notebook-frame {
+        height: 1000px;
+    }
+
+}
